@@ -2,19 +2,19 @@ package com.rays.oop.overriding;
 
 public class Circle extends Shape {
 
-	private int radius;
+	private int r;
 
-	public int getRadius() {
-		return radius;
+	public int getR() {
+		return r;
 	}
 
-	public void setRadius(int radius) {
-		this.radius = radius;
+	public void setR(int r) {
+		this.r = r;
 	}
 
-//	@Override
-//	public void area() {
-//		System.out.println(Math.PI * radius * radius);
-//	}
+	@Override
+	public void area() {
+		System.out.println("area of circle: " + (3.14 * r * r));
+	}
 
 }

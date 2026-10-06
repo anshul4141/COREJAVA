@@ -6,14 +6,21 @@ public class TestShape {
 
 		Circle c = new Circle();
 
-		c.setColor("red");
-		c.setBorderWidth(2);
-		c.setRadius(2);
+		c.setR(5);
 
-		System.out.println("color: " + c.getColor());
-		System.out.println("border width: " + c.getBorderWidth());
-		System.out.println("radius: " + c.getRadius());
+		System.out.println(c.getR());
 		c.area();
+		
+		System.out.println("--------------");
+		
+		Rectangle r = new Rectangle();
+		
+		r.setLenght(4);
+		r.setWidth(2);
+		
+		System.out.println(r.getLenght());
+		System.out.println(r.getWidth());
+		r.area();
 
 	}
 

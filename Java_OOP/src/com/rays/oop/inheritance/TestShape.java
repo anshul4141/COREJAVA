@@ -4,46 +4,35 @@ public class TestShape {
 
 	public static void main(String[] args) {
 
-		System.out.println("--------cirlce--------");
-		Circle c = new Circle();
+		System.out.println("----rectangle----");
 
-		c.setRadius(2);
-		c.setColor("red");
-		c.setBorderWidth(1);
-
-		System.out.println("radius: " + c.getRadius()); // Child property
-		System.out.println("color: " + c.getColor()); // Parent class property
-		System.out.println("borderWidth: " + c.getBorderWidth()); // parent class property
-		c.area();
-
-		System.out.println("--------rectangle--------");
 		Rectangle r = new Rectangle();
 
-		r.setLenght(5);
-		r.setWidht(10);
-		r.setColor("blue");
-		r.setBorderWidth(3);
+		r.setColor("Red");
+		r.setBorderWidth(1);
+		r.setLength(5);
+		r.setWidth(2);
 
-		System.out.println("lenght: " + r.getLenght());
-		System.out.println("width: " + r.getWidht());
-		System.out.println("color: " + r.getColor());
-		System.out.println("borderWidth: " + r.getBorderWidth());
+		System.out.println(r.getColor());
+		System.out.println(r.getBorderWidth());
+		System.out.println(r.getLength());
+		System.out.println(r.getWidth());
 		r.area();
 
-		System.out.println("--------triangle--------");
-		Triangle t = new Triangle();
+		System.out.println("----circle----");
 
-		t.setBase(2);
-		t.setHight(2);
-		t.setColor("green");
-		t.setBorderWidth(1);
+		Circle c = new Circle();
 
-		System.out.println("base: " + t.getBase());
-		System.out.println("hight: " + t.getHight());
-		System.out.println("color: " + t.getColor());
-		System.out.println("borderWidth: " + t.getBorderWidth());
-		t.area();
+		c.setColor("blue");
+		c.setBorderWidth(1);
+		c.setRadius(4);
 
+		System.out.println(c.getColor());
+		System.out.println(c.getBorderWidth());
+		System.out.println(c.getRadius());
+		c.area();
+
+		System.out.println("----triangle----");
 	}
 
 }

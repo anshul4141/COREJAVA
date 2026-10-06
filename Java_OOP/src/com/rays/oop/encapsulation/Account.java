@@ -30,17 +30,15 @@ public class Account {
 		this.balance = balance;
 	}
 
-	public void deposit(double amt) {
-		balance = balance + amt;
-		System.out.println("total balance after deposit: " + balance);
+	public void deposite(double amount) {
+		balance = balance + amount;
 	}
 
-	public void withdrawal(double amt) {
-		if (amt > balance) {
-			System.err.println("insufficent fund transfer");
+	public void withdraw(double amount) {
+		if (amount > balance) {
+			System.out.println("insufficent fund transfer");
 		} else {
-			balance = balance - amt;
-			System.out.println("total balance after withdrawal: " + balance);
+			balance = balance - amount;
 		}
 	}
 

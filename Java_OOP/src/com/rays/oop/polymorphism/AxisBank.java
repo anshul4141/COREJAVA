@@ -3,13 +3,8 @@ package com.rays.oop.polymorphism;
 public class AxisBank extends Bank {
 
 	@Override
-	public String getName() {
+	public String bankName() {
 		return "AxisBank";
-	}
-
-	@Override
-	public double interestRate() {
-		return 11.25;
 	}
 
 }
